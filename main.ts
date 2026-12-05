@@ -29,8 +29,10 @@ import { join } from "node:path";
 const MAX_CHARS = 240;
 
 const review =
-  "Two stars: the sommelier proudly poured me a $900 glass of water melted from a crater that " +
-  "hasn't seen sunlight in two billion years, and frankly it tasted like it.";
+  // Review (agy): "a lunar crater" pins the venue in the sentence itself, so criterion 1 (a review
+  // of the Moon) is explicit rather than inferred.
+  "Two stars: the sommelier proudly poured me a $900 glass of water melted from a lunar crater " +
+  "that hasn't seen sunlight in two billion years, and frankly it tasted like it.";
 
 /** Gate plus the brief's literal shape: one sentence, so one terminal mark, at the very end. */
 function check(text: string): void {
