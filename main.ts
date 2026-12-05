@@ -18,7 +18,10 @@
 //      (one idea, only true of the Moon: its polar craters hold ancient ice in permanent shadow)
 //   5. "The tasting menu is flawless, but I could see my own kitchen from the window seat."
 //      (sweet, but no rating and soft punch)
-// Pass 1 picks #4.
+// Pass 1 picked #4.
+// Pass 2, after re-reading criterion 1 ("from someone who has just eaten there"): #4 described the
+// wine list in the present tense, like a menu. Now the sommelier pours it and the diner reports what
+// it tasted like, so it is a meal that happened, with the verdict still landing on the last words.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
@@ -26,8 +29,8 @@ import { join } from "node:path";
 const MAX_CHARS = 240;
 
 const review =
-  "Two stars: the sommelier's pride is a $900 glass of water melted from a crater that hasn't " +
-  "seen sunlight in two billion years, and frankly it tastes like it.";
+  "Two stars: the sommelier proudly poured me a $900 glass of water melted from a crater that " +
+  "hasn't seen sunlight in two billion years, and frankly it tasted like it.";
 
 /** Gate plus the brief's literal shape: one sentence, so one terminal mark, at the very end. */
 function check(text: string): void {
